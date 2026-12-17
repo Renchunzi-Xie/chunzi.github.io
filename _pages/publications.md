@@ -30,6 +30,7 @@ author_profile: true
   <button class="filter" data-filter="lead">First / Corresponding</button>
   <button class="filter" data-filter="conference">Conference</button>
   <button class="filter" data-filter="journal">Journal</button>
+  <button class="filter" data-filter="preprint">Under Review</button>
 </div>
 
 {% assign groups = pubs | group_by: "year" %}
@@ -44,7 +45,7 @@ author_profile: true
     <article class="pub" data-type="{{ p.type }}" data-lead="{% if p.lead %}1{% else %}0{% endif %}">
       <div class="pub__badge venue--{{ venue_key }}">
         <span class="pub__venue">{{ p.short }}</span>
-        {% if p.type != "preprint" %}<span class="pub__year">{{ p.year }}</span>{% endif %}
+        {% if p.type != "preprint" %}<span class="pub__year">{{ p.year }}</span>{% elsif p.badge_year %}<span class="pub__year">{{ p.badge_year }}</span>{% endif %}
       </div>
       <div class="pub__body">
         <h3 class="pub__title">{{ p.title }}</h3>

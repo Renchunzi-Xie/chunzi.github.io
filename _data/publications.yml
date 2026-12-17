@@ -3,6 +3,14 @@
 # type: conference | journal | preprint
 # lead: true if I am first or corresponding author
 
+- title: "Ranking Black-Box LMMs Without Labels via Visually Grounded Cross-Model Agreement"
+  authors: "Kerun Mi, Weijian Deng, Renchunzi Xie"
+  venue: "International Conference on Learning Representations (ICLR 2027), under review"
+  short: "ICLR"
+  badge_year: "2027"
+  year: "Under Review"
+  type: preprint
+
 - title: "Leveraging Gradients for Unsupervised Accuracy Estimation under Distribution Shift"
   authors: "Renchunzi Xie, Ambroise Odonnat, Vasilii Feofanov, Ievgen Redko, Jianfeng Zhang, Bo An"
   venue: "Transactions on Machine Learning Research"
