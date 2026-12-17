@@ -5,11 +5,10 @@
 
 - title: "Ranking Black-Box LMMs Without Labels via Visually Grounded Cross-Model Agreement"
   authors: "Kerun Mi, Weijian Deng, Renchunzi Xie*"
-  venue: "International Conference on Learning Representations (ICLR 2027), under review"
+  venue: "International Conference on Learning Representations"
   short: "ICLR"
-  badge_year: "2027"
-  year: "Under Review"
-  type: preprint
+  year: 2027
+  type: conference
   lead: true
 
 - title: "Leveraging Gradients for Unsupervised Accuracy Estimation under Distribution Shift"
